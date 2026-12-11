@@ -5,15 +5,15 @@
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/stats.svg?v=90195ed3" alt="Total contributions and top languages" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/stats.svg?v=8078c9c4" alt="Total contributions and top languages" />
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=9ee9c948" alt="Contribution streak" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=ba43d982" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/graph.svg?v=f55bf476" alt="Weekly contributions over the last 12 months" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/graph.svg?v=f6061d7a" alt="Weekly contributions over the last 12 months" />
 </p>
 
 <p align="center">

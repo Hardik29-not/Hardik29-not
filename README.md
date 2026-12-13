@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=f40625a5" alt="Contribution streak" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=8890390a" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/graph.svg?v=f6061d7a" alt="Weekly contributions over the last 12 months" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/graph.svg?v=189934dc" alt="Weekly contributions over the last 12 months" />
 </p>
 
 <p align="center">

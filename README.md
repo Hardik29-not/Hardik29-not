@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=3b0ab0a4" alt="Contribution streak" />
+  <img width="84%" src="https://raw.githubusercontent.com/Hardik29-not/Hardik29-not/main/assets/streak.svg?v=3c77d039" alt="Contribution streak" />
 </p>
 
 <p align="center">
